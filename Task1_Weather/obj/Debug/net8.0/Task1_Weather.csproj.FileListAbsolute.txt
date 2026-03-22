@@ -1,0 +1,14 @@
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/bin/Debug/net8.0/Task1_Weather.deps.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/bin/Debug/net8.0/Task1_Weather.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/bin/Debug/net8.0/Task1_Weather.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/obj/Debug/net8.0/Task1_Weather.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/obj/Debug/net8.0/Task1_Weather.AssemblyInfoInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/obj/Debug/net8.0/Task1_Weather.AssemblyInfo.cs
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/obj/Debug/net8.0/Task1_Weather.csproj.CoreCompileInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/obj/Debug/net8.0/Task1_Weather.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/obj/Debug/net8.0/refint/Task1_Weather.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/obj/Debug/net8.0/Task1_Weather.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/obj/Debug/net8.0/ref/Task1_Weather.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/bin/Debug/net8.0/Task1_Weather
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/bin/Debug/net8.0/Task1_Weather.runtimeconfig.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Weather/obj/Debug/net8.0/Task1_Weather.genruntimeconfig.cache

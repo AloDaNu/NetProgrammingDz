@@ -1,0 +1,14 @@
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/bin/Debug/net8.0/Task3_Movie.deps.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/bin/Debug/net8.0/Task3_Movie.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/bin/Debug/net8.0/Task3_Movie.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/obj/Debug/net8.0/Task3_Movie.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/obj/Debug/net8.0/Task3_Movie.AssemblyInfoInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/obj/Debug/net8.0/Task3_Movie.AssemblyInfo.cs
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/obj/Debug/net8.0/Task3_Movie.csproj.CoreCompileInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/obj/Debug/net8.0/Task3_Movie.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/obj/Debug/net8.0/refint/Task3_Movie.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/obj/Debug/net8.0/Task3_Movie.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/obj/Debug/net8.0/ref/Task3_Movie.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/bin/Debug/net8.0/Task3_Movie
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/bin/Debug/net8.0/Task3_Movie.runtimeconfig.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_Movie/obj/Debug/net8.0/Task3_Movie.genruntimeconfig.cache

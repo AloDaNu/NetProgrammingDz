@@ -1,0 +1,17 @@
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/bin/Debug/net8.0/Task2_MultiSearch.deps.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/bin/Debug/net8.0/Task2_MultiSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/bin/Debug/net8.0/Task2_MultiSearch.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/Task2_MultiSearch.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/Task2_MultiSearch.AssemblyInfoInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/Task2_MultiSearch.AssemblyInfo.cs
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/Task2_MultiSearch.csproj.CoreCompileInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/Task2_MultiSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/refint/Task2_MultiSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/Task2_MultiSearch.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/ref/Task2_MultiSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/bin/Debug/net8.0/Task2_MultiSearch
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/bin/Debug/net8.0/Task2_MultiSearch.runtimeconfig.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/bin/Debug/net8.0/HtmlAgilityPack.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/Task2_MultiSearch.csproj.AssemblyReference.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/Task2_Mu.D4738DBD.Up2Date
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_MultiSearch/obj/Debug/net8.0/Task2_MultiSearch.genruntimeconfig.cache

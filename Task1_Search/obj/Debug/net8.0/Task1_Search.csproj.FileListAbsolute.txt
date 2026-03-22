@@ -1,0 +1,17 @@
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/Task1_Search.csproj.AssemblyReference.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/Task1_Search.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/Task1_Search.AssemblyInfoInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/Task1_Search.AssemblyInfo.cs
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/Task1_Search.csproj.CoreCompileInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/bin/Debug/net8.0/Task1_Search
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/bin/Debug/net8.0/Task1_Search.deps.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/bin/Debug/net8.0/Task1_Search.runtimeconfig.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/bin/Debug/net8.0/Task1_Search.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/bin/Debug/net8.0/Task1_Search.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/bin/Debug/net8.0/HtmlAgilityPack.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/Task1_Se.008F5EE5.Up2Date
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/Task1_Search.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/refint/Task1_Search.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/Task1_Search.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/Task1_Search.genruntimeconfig.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/obj/Debug/net8.0/ref/Task1_Search.dll

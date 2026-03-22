@@ -1,0 +1,14 @@
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/bin/Debug/net8.0/Task3_ImageSearch.deps.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/bin/Debug/net8.0/Task3_ImageSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/bin/Debug/net8.0/Task3_ImageSearch.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/obj/Debug/net8.0/Task3_ImageSearch.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/obj/Debug/net8.0/Task3_ImageSearch.AssemblyInfoInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/obj/Debug/net8.0/Task3_ImageSearch.AssemblyInfo.cs
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/obj/Debug/net8.0/Task3_ImageSearch.csproj.CoreCompileInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/obj/Debug/net8.0/Task3_ImageSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/obj/Debug/net8.0/refint/Task3_ImageSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/obj/Debug/net8.0/Task3_ImageSearch.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/obj/Debug/net8.0/ref/Task3_ImageSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/bin/Debug/net8.0/Task3_ImageSearch
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/bin/Debug/net8.0/Task3_ImageSearch.runtimeconfig.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task3_ImageSearch/obj/Debug/net8.0/Task3_ImageSearch.genruntimeconfig.cache

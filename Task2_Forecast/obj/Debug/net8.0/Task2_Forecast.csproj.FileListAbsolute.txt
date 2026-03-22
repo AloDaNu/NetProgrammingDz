@@ -1,0 +1,14 @@
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/bin/Debug/net8.0/Task2_Forecast.deps.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/bin/Debug/net8.0/Task2_Forecast.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/bin/Debug/net8.0/Task2_Forecast.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/obj/Debug/net8.0/Task2_Forecast.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/obj/Debug/net8.0/Task2_Forecast.AssemblyInfoInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/obj/Debug/net8.0/Task2_Forecast.AssemblyInfo.cs
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/obj/Debug/net8.0/Task2_Forecast.csproj.CoreCompileInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/obj/Debug/net8.0/Task2_Forecast.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/obj/Debug/net8.0/refint/Task2_Forecast.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/obj/Debug/net8.0/Task2_Forecast.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/obj/Debug/net8.0/ref/Task2_Forecast.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/bin/Debug/net8.0/Task2_Forecast
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/bin/Debug/net8.0/Task2_Forecast.runtimeconfig.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task2_Forecast/obj/Debug/net8.0/Task2_Forecast.genruntimeconfig.cache

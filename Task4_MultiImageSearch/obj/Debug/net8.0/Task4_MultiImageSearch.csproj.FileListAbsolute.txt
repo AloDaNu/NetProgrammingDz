@@ -1,0 +1,14 @@
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/bin/Debug/net8.0/Task4_MultiImageSearch.deps.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/bin/Debug/net8.0/Task4_MultiImageSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/bin/Debug/net8.0/Task4_MultiImageSearch.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/obj/Debug/net8.0/Task4_MultiImageSearch.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/obj/Debug/net8.0/Task4_MultiImageSearch.AssemblyInfoInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/obj/Debug/net8.0/Task4_MultiImageSearch.AssemblyInfo.cs
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/obj/Debug/net8.0/Task4_MultiImageSearch.csproj.CoreCompileInputs.cache
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/obj/Debug/net8.0/Task4_MultiImageSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/obj/Debug/net8.0/refint/Task4_MultiImageSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/obj/Debug/net8.0/Task4_MultiImageSearch.pdb
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/obj/Debug/net8.0/ref/Task4_MultiImageSearch.dll
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/bin/Debug/net8.0/Task4_MultiImageSearch
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/bin/Debug/net8.0/Task4_MultiImageSearch.runtimeconfig.json
+/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task4_MultiImageSearch/obj/Debug/net8.0/Task4_MultiImageSearch.genruntimeconfig.cache

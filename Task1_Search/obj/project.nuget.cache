@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "uYgfTpFwOAY=",
+  "success": true,
+  "projectFilePath": "/Users/dimamilushkin/RiderProjects/NetProgrammingDz/Task1_Search/Task1_Search.csproj",
+  "expectedPackageFiles": [
+    "/Users/dimamilushkin/.nuget/packages/htmlagilitypack/1.12.4/htmlagilitypack.1.12.4.nupkg.sha512"
+  ],
+  "logs": []
+}
